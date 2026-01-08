@@ -1,0 +1,5 @@
+[
+  { "id": 0, "name": "Manger", "completed": true },
+  { "id": 1, "name": "Dormir", "completed": false },
+  { "id": 2, "name": "Recommencer", "completed": false }
+]
